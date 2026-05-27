@@ -1,0 +1,257 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body{
+    background:#F5F7FA;
+    color:#333;
+    padding-top:90px;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+/* Header */
+header{
+    background:#033f33;
+    color:white;
+    padding:15px 0;
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    z-index:1000;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+    flex:1;
+}
+
+.nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.nav h1{
+    font-size:24px;
+}
+
+.nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+    padding:6px 10px;
+}
+
+/* Hero Section */
+
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:50px 0;
+    gap:40px;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h2{
+    font-size:32px;
+    margin-bottom:15px;
+    color:#28A745;
+}
+
+.hero-text p{
+    margin-bottom:20px;
+    line-height:1.6;
+}
+
+.btn{
+    background:#28A745;
+    color:white;
+    padding:12px 20px;
+    text-decoration:none;
+    border-radius:6px;
+    display:inline-block;
+}
+
+/* Doctor Image */
+
+.hero img{
+    width:350px;
+    border-radius:10px;
+}
+
+/* About Section */
+
+.about{
+    padding:40px 0;
+}
+
+.about h3{
+    color:#28A745;
+    margin-bottom:10px;
+}
+
+/* Footer */
+
+footer{
+    background:#033f33;
+    color:white;
+    padding:20px 0;
+    margin-top:40px;
+}
+
+footer p{
+    text-align:center;
+}
+
+/* Mobile Responsive */
+
+@media(max-width:768px){
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero img{
+    width:100%;
+    max-width:300px;
+}
+
+.nav{
+    flex-direction:column;
+    align-items:flex-start;
+}
+
+.nav h1{
+    margin-bottom:10px;
+    font-size:22px;
+}
+
+.nav div{
+    display:flex;
+    gap:15px;
+}
+
+.queue-form-card,
+    .queue-info-card {
+        margin-top: 100px; /* more spacing from header for mobile */
+        padding: 20px;
+    }
+
+}
+
+.form-card{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    max-width:500px;
+    margin:40px auto;
+}
+
+.form-card h2{
+    margin-bottom:15px;
+    color:#28A745;
+}
+
+.form-card p{
+    margin-bottom:20px;
+}
+
+.form-card input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+
+
+/* Queue status page styling */
+.queue-status-page {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Card for form */
+.queue-form-card,
+.queue-info-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 25px;
+    margin-top: 50px; /* spacing from header */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Form inputs */
+.queue-form-card input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+/* Form button */
+.queue-form-card button {
+    width: 100%;
+    padding: 12px;
+    background-color: #28A745; /* clinic blue */
+    color: #fff;
+    
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.queue-form-card button:hover {
+    background-color: #28A745;
+}
+
+.header-bar{
+
+background:#2C7BE5;
+color:white;
+padding:15px 25px;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+
+}
+
+.header-title{
+
+font-size:22px;
+font-weight:bold;
+
+}
+
+.header-right{
+
+font-size:14px;
+
+}
