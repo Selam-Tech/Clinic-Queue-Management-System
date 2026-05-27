@@ -35,6 +35,12 @@ The goal of this project is to create a digital solution for clinics to manage p
 - Real-time queue updates
 - Reporting and analytics
 
+### Homepage
+![Homepage](screenshots/homepage.jpg)
+
+### Booking Page
+![Booking Page](screenshots/booking.jpg)
+
 ## Author
 
 Selamawit Mekbib
