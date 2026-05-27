@@ -39,7 +39,7 @@ The goal of this project is to create a digital solution for clinics to manage p
 ![Homepage](screenshots/homepage.jpg)
 
 ### Booking Page
-![Booking Page](screenshots/booking.jpg)
+![Booking Page](screenshots/getqueue.jpg)
 
 ## Author
 
